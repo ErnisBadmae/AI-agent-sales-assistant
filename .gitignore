@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+agent_lifecycle.log
+agent.log
+low_conf_products.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/agent_states.db
+data/dialogs.db
+
+# User contexts (персональные данные)
+user_contexts/
+!user_contexts/.gitkeep
+
+# Credentials
+credentials.json
+service_account.json
+*.pem
+*.key
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# OS
+Thumbs.db
+
